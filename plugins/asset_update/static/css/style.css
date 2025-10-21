@@ -1,0 +1,343 @@
+/* Asset Update Plugin Styles - Isolated */
+
+.asset-update-plugin-container {
+    padding: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.asset-update-plugin-title {
+    font-size: 32px;
+    font-weight: 800;
+    margin-bottom: 2rem;
+    letter-spacing: -0.02em;
+    text-align: center;
+    color: var(--text-primary, #18181b);
+}
+
+/* Status Section */
+.asset-status-section {
+    margin-bottom: 2rem;
+}
+
+.asset-status-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.asset-status-card {
+    background: var(--bg-secondary, #ffffff);
+    border-radius: 20px;
+    padding: 2rem;
+    border: 2px solid var(--border-color, #e4e4e7);
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    transition: all 0.3s;
+}
+
+.asset-status-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+    border-color: var(--accent-primary, #fbbf24);
+}
+
+.asset-status-icon {
+    font-size: 48px;
+    width: 80px;
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #fef3c7 0%, #fde68a 100%);
+    border-radius: 50%;
+    flex-shrink: 0;
+}
+
+.asset-status-info {
+    flex: 1;
+}
+
+.asset-status-info h3 {
+    font-size: 20px;
+    font-weight: 800;
+    margin-bottom: 0.5rem;
+    color: var(--text-primary, #18181b);
+}
+
+.asset-status-time {
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--text-secondary, #71717a);
+    margin-bottom: 0.5rem;
+}
+
+.asset-status-file {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--text-tertiary, #a1a1aa);
+    font-family: 'SF Mono', monospace;
+    background: var(--bg-primary, #fafaf9);
+    padding: 4px 8px;
+    border-radius: 6px;
+}
+
+/* Progress Section */
+.asset-progress-section {
+    background: var(--bg-secondary, #ffffff);
+    border-radius: 20px;
+    padding: 2rem;
+    border: 2px solid var(--accent-primary, #fbbf24);
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+    margin-bottom: 2rem;
+}
+
+.asset-progress-container {
+    text-align: center;
+}
+
+.asset-progress-bar {
+    width: 100%;
+    height: 12px;
+    background: var(--bg-primary, #fafaf9);
+    border-radius: 6px;
+    overflow: hidden;
+    margin-bottom: 1rem;
+    box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.asset-progress-fill {
+    height: 100%;
+    background: linear-gradient(90deg, var(--accent-primary, #fbbf24), var(--accent-dark, #f59e0b));
+    border-radius: 6px;
+    transition: width 0.5s ease;
+    position: relative;
+}
+
+.asset-progress-fill::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+    animation: asset-progress-shine 2s infinite;
+}
+
+@keyframes asset-progress-shine {
+    0% { transform: translateX(-100%); }
+    100% { transform: translateX(100%); }
+}
+
+.asset-progress-text {
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--text-primary, #18181b);
+}
+
+/* Action Buttons */
+.asset-action-buttons {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.5rem;
+}
+
+.asset-update-btn {
+    padding: 1.5rem 2rem;
+    font-size: 16px;
+    font-weight: 700;
+    border: none;
+    border-radius: 16px;
+    cursor: pointer;
+    transition: all 0.3s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.75rem;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+    min-height: 80px;
+}
+
+.asset-update-btn:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+}
+
+.asset-update-btn:active {
+    transform: translateY(-2px);
+}
+
+.asset-update-btn svg {
+    flex-shrink: 0;
+}
+
+.asset-vaistines-btn {
+    background: linear-gradient(135deg, #3b82f6 0%, #1d4ed8 100%);
+    color: white;
+}
+
+.asset-vaistines-btn:hover {
+    background: linear-gradient(135deg, #2563eb 0%, #1e40af 100%);
+}
+
+.asset-biuras-btn {
+    background: linear-gradient(135deg, #10b981 0%, #047857 100%);
+    color: white;
+}
+
+.asset-biuras-btn:hover {
+    background: linear-gradient(135deg, #059669 0%, #065f46 100%);
+}
+
+.asset-both-btn {
+    background: linear-gradient(135deg, #fbbf24 0%, #f59e0b 100%);
+    color: white;
+}
+
+.asset-both-btn:hover {
+    background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
+}
+
+/* Loading Spinner */
+.asset-loading-spinner {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 3rem 2rem;
+    color: var(--text-secondary, #71717a);
+}
+
+.asset-spinner {
+    border: 4px solid var(--border-light, #f4f4f5);
+    border-top: 4px solid var(--accent-primary, #fbbf24);
+    border-radius: 50%;
+    width: 48px;
+    height: 48px;
+    animation: asset-spin 0.8s linear infinite;
+    margin-bottom: 1rem;
+}
+
+.asset-loading-spinner p {
+    font-size: 16px;
+    font-weight: 600;
+}
+
+@keyframes asset-spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* Error State */
+.asset-error-state {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 3rem 2rem;
+    text-align: center;
+}
+
+.asset-error-state h3 {
+    font-size: 24px;
+    font-weight: 800;
+    color: var(--text-primary, #18181b);
+    margin-bottom: 0.5rem;
+}
+
+.asset-error-state p {
+    font-size: 16px;
+    color: var(--text-secondary, #71717a);
+    margin-bottom: 1.5rem;
+    line-height: 1.6;
+}
+
+.asset-btn-retry {
+    padding: 12px 24px;
+    font-size: 15px;
+    font-weight: 700;
+    background: linear-gradient(135deg, #fbbf24 0%, #f59e0b 100%);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.asset-btn-retry:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(251, 191, 36, 0.4);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .asset-update-plugin-container {
+        padding: 1rem;
+    }
+    
+    .asset-update-plugin-title {
+        font-size: 28px;
+    }
+    
+    .asset-status-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .asset-action-buttons {
+        grid-template-columns: 1fr;
+    }
+    
+    .asset-status-card {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .asset-status-icon {
+        margin-bottom: 1rem;
+    }
+}
+
+/* Dark Mode Support */
+body.dark-mode .asset-status-card {
+    background: var(--bg-secondary, #27272a);
+    border-color: var(--border-color, #3f3f46);
+}
+
+body.dark-mode .asset-status-card:hover {
+    border-color: var(--accent-primary, #fbbf24);
+}
+
+body.dark-mode .asset-status-icon {
+    background: linear-gradient(135deg, #374151 0%, #4b5563 100%);
+}
+
+body.dark-mode .asset-status-file {
+    background: var(--bg-primary, #18181b);
+    color: var(--text-tertiary, #71717a);
+}
+
+body.dark-mode .asset-progress-section {
+    background: var(--bg-secondary, #27272a);
+    border-color: var(--accent-primary, #fbbf24);
+}
+
+body.dark-mode .asset-progress-bar {
+    background: var(--bg-primary, #18181b);
+}
+
+body.dark-mode .asset-spinner {
+    border-color: var(--border-color, #3f3f46);
+    border-top-color: var(--accent-primary, #fbbf24);
+}
+
+body.dark-mode .asset-error-state h3 {
+    color: var(--text-primary, #fafafa);
+}
+
+body.dark-mode .asset-error-state p {
+    color: var(--text-secondary, #a1a1aa);
+}

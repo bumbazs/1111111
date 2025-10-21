@@ -1,0 +1,345 @@
+/* Biuro Darbuotojai Styles */
+
+.biuro-darbuotojai-container {
+    padding: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.biuro-darbuotojai-title {
+    font-size: 32px;
+    font-weight: 800;
+    margin-bottom: 2rem;
+    letter-spacing: -0.02em;
+}
+
+/* Search Bar */
+.search-bar {
+    margin-bottom: 2rem;
+}
+
+.search-bar input {
+    width: 100%;
+    padding: 16px 20px;
+    font-size: 16px;
+    font-weight: 500;
+    border: 2px solid #e4e4e7;
+    border-radius: 12px;
+    background: white;
+    color: #18181b;
+    transition: all 0.2s;
+}
+
+.search-bar input:focus {
+    outline: none;
+    border-color: #fbbf24;
+    box-shadow: 0 0 0 4px rgba(251, 191, 36, 0.1);
+}
+
+.search-bar input::placeholder {
+    color: #a1a1aa;
+}
+
+/* Employees List */
+.employees-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(400px, 1fr));
+    gap: 1.5rem;
+}
+
+/* Employee Card */
+.employee-card {
+    background: white;
+    border-radius: 16px;
+    padding: 1.5rem;
+    border: 2px solid #e4e4e7;
+    transition: all 0.3s;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+}
+
+.employee-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    border-color: #fbbf24;
+}
+
+.employee-info {
+    display: flex;
+    gap: 1rem;
+    flex: 1;
+}
+
+.employee-avatar {
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #fef3c7 0%, #fde68a 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    font-weight: 800;
+    color: #92400e;
+    flex-shrink: 0;
+}
+
+.employee-details {
+    flex: 1;
+    min-width: 0;
+}
+
+.employee-name {
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+    color: #18181b;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.employee-meta {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+}
+
+.meta-item {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 13px;
+    color: #71717a;
+    font-weight: 500;
+}
+
+.meta-item svg {
+    opacity: 0.5;
+    flex-shrink: 0;
+}
+
+/* Actions */
+.employee-actions {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.btn-connect {
+    padding: 12px 20px;
+    font-size: 14px;
+    font-weight: 700;
+    background: linear-gradient(135deg, #fbbf24 0%, #f59e0b 100%);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.2s;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    box-shadow: 0 4px 14px 0 rgba(251, 191, 36, 0.3);
+    white-space: nowrap;
+}
+
+.btn-connect:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px 0 rgba(251, 191, 36, 0.45);
+}
+
+.btn-connect svg {
+    width: 16px;
+    height: 16px;
+}
+
+/* Loading State */
+.loading-spinner {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 4rem 2rem;
+    color: #71717a;
+}
+
+.loading-spinner .spinner {
+    border: 3px solid #f4f4f5;
+    border-top: 3px solid #fbbf24;
+    border-radius: 50%;
+    width: 48px;
+    height: 48px;
+    animation: spin 0.8s linear infinite;
+    margin-bottom: 1rem;
+}
+
+@keyframes spin {
+    to { transform: rotate(360deg); }
+}
+
+.loading-spinner p {
+    font-size: 16px;
+    font-weight: 600;
+}
+
+/* Empty State */
+.empty-state {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 4rem 2rem;
+    text-align: center;
+    color: #71717a;
+}
+
+.empty-state h3 {
+    font-size: 20px;
+    font-weight: 700;
+    color: #18181b;
+    margin-bottom: 0.5rem;
+}
+
+.empty-state p {
+    font-size: 15px;
+}
+
+/* Error State */
+.error-state {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 4rem 2rem;
+    text-align: center;
+}
+
+.error-state h3 {
+    font-size: 20px;
+    font-weight: 700;
+    color: #18181b;
+    margin-bottom: 0.5rem;
+}
+
+.error-state p {
+    font-size: 15px;
+    color: #71717a;
+    margin-bottom: 1.5rem;
+}
+
+.btn-retry {
+    padding: 12px 24px;
+    font-size: 15px;
+    font-weight: 700;
+    background: linear-gradient(135deg, #fbbf24 0%, #f59e0b 100%);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.btn-retry:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px 0 rgba(251, 191, 36, 0.45);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .employees-list {
+        grid-template-columns: 1fr;
+    }
+    
+    .employee-card {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    
+    .employee-actions {
+        width: 100%;
+    }
+    
+    .btn-connect {
+        width: 100%;
+        justify-content: center;
+    }
+}
+
+/* Dark Mode Support */
+body.dark-mode .biuro-darbuotojai-container {
+    color: #fafafa;
+}
+
+body.dark-mode .biuro-darbuotojai-title {
+    color: #fafafa;
+}
+
+body.dark-mode .search-bar input {
+    background: #27272a;
+    color: #fafafa;
+    border-color: #3f3f46;
+}
+
+body.dark-mode .search-bar input:focus {
+    border-color: #71717a;
+    box-shadow: 0 0 0 4px rgba(113, 113, 122, 0.1);
+}
+
+body.dark-mode .search-bar input::placeholder {
+    color: #71717a;
+}
+
+body.dark-mode .employee-card {
+    background: #27272a;
+    border-color: #3f3f46;
+}
+
+body.dark-mode .employee-card:hover {
+    border-color: #71717a;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+
+body.dark-mode .employee-avatar {
+    background: linear-gradient(135deg, #3f3f46 0%, #52525b 100%);
+    color: #fbbf24;
+}
+
+body.dark-mode .employee-name {
+    color: #fafafa;
+}
+
+body.dark-mode .meta-item {
+    color: #a1a1aa;
+}
+
+body.dark-mode .empty-state,
+body.dark-mode .error-state,
+body.dark-mode .loading-spinner {
+    color: #a1a1aa;
+}
+
+body.dark-mode .empty-state h3,
+body.dark-mode .error-state h3 {
+    color: #fafafa;
+}
+
+body.dark-mode .empty-state svg,
+body.dark-mode .error-state svg {
+    opacity: 0.2;
+}
+
+body.dark-mode .btn-retry {
+    background: linear-gradient(135deg, #52525b 0%, #71717a 100%);
+    box-shadow: 0 4px 14px 0 rgba(0, 0, 0, 0.5);
+}
+
+body.dark-mode .btn-retry:hover {
+    background: linear-gradient(135deg, #71717a 0%, #a1a1aa 100%);
+    box-shadow: 0 6px 20px 0 rgba(0, 0, 0, 0.6);
+}
+
+body.dark-mode .loading-spinner .spinner {
+    border-color: #3f3f46;
+    border-top-color: #71717a;
+}
